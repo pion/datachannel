@@ -19,6 +19,9 @@
 ### Roadmap
 The library is used as a part of our WebRTC implementation. Please refer to that [roadmap](https://github.com/pion/webrtc/issues/9) to track our major milestones.
 
+### Standalone Usage
+`pion/datachannel` can also be used standalone over any `pion/sctp` association (for example, backed by a DTLS, TCP, or in-memory `net.Conn`) without a full WebRTC `PeerConnection`. See [`example_test.go`](example_test.go) for a complete runnable example using `datachannel.Dial`, `datachannel.Accept`, `WriteDataChannel`, and `ReadDataChannel`.
+
 ### Community
 Pion has an active community on the [Discord](https://discord.gg/PngbdqpFbt).
 
